@@ -3,7 +3,7 @@ export const LANGS = ['si', 'ta', 'en'];
 
 export const STRINGS = {
   en: {
-    tagline: 'Every mobile code in one tap. Works with no data and no credit.',
+    tagline: 'Your network codes in one tap. Works with no data and no credit.',
     chooseOperator: 'Your network',
     dial: 'Dial',
     copy: 'Copy',
@@ -22,7 +22,7 @@ export const STRINGS = {
     offlineReady: 'Ready to use offline',
   },
   si: {
-    tagline: 'සියලු ජංගම කේත එක් තට්ටුවකින්. ඩේටා හෝ මුදල් නැතිව වැඩ කරයි.',
+    tagline: 'ඔබේ ජාලයේ කේත එක් තට්ටුවකින්. ඩේටා හෝ මුදල් නැතිව වැඩ කරයි.',
     chooseOperator: 'ඔබේ ජාලය',
     dial: 'අමතන්න',
     copy: 'පිටපත්',
@@ -41,7 +41,7 @@ export const STRINGS = {
     offlineReady: 'නොබැඳිව භාවිතයට සූදානම්',
   },
   ta: {
-    tagline: 'எல்லா மொபைல் குறியீடுகளும் ஒரே தட்டலில். டேட்டா, பணம் இல்லாமலும் இயங்கும்.',
+    tagline: 'உங்கள் நெட்வொர்க் குறியீடுகள் ஒரே தட்டலில். டேட்டா, பணம் இல்லாமலும் இயங்கும்.',
     chooseOperator: 'உங்கள் நெட்வொர்க்',
     dial: 'டயல்',
     copy: 'நகல்',

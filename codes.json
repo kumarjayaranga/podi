@@ -5,9 +5,9 @@
       "id": "dialog",
       "name": "Dialog",
       "note": {
-        "en": "dialog.lk lists no direct balance code. Open #678# and pick option 2 for a 7-day charging summary, or use the MyDialog app.",
-        "si": "dialog.lk හි සෘජු ශේෂ කේතයක් නැත. #678# විවෘත කර 2 තෝරන්න (දින 7 ගාස්තු සාරාංශය), නැතහොත් MyDialog යෙදුම භාවිත කරන්න.",
-        "ta": "dialog.lk-இல் நேரடி இருப்புக் குறியீடு இல்லை. #678# திறந்து 2 ஐத் தேர்வு செய்யவும் (7 நாள் கட்டணச் சுருக்கம்), அல்லது MyDialog செயலியைப் பயன்படுத்தவும்."
+        "en": "We could not find a direct balance code on dialog.lk. Open #678# and pick option 2 for a 7-day charging summary, or use the MyDialog app.",
+        "si": "dialog.lk හි සෘජු ශේෂ කේතයක් අපට සොයාගත නොහැකි විය. #678# විවෘත කර 2 තෝරන්න (දින 7 ගාස්තු සාරාංශය), නැතහොත් MyDialog යෙදුම භාවිත කරන්න.",
+        "ta": "dialog.lk-இல் நேரடி இருப்புக் குறியீட்டை எங்களால் கண்டுபிடிக்க முடியவில்லை. #678# திறந்து 2 ஐத் தேர்வு செய்யவும் (7 நாள் கட்டணச் சுருக்கம்), அல்லது MyDialog செயலியைப் பயன்படுத்தவும்."
       },
       "actions": [
         {
@@ -62,28 +62,62 @@
           "type": "check",
           "code": "*100#",
           "label": {
-            "en": "Check balance",
-            "si": "ශේෂය බලන්න",
-            "ta": "இருப்பைச் சரிபார்க்க"
+            "en": "Prepaid balance",
+            "si": "පෙරගෙවුම් ශේෂය",
+            "ta": "ப்ரீபெய்ட் இருப்பு"
           },
-          "source": "https://www.mobitel.lk/smart-loan",
+          "hint": {
+            "en": "Balance arrives by SMS",
+            "si": "ශේෂය SMS මගින් ලැබේ",
+            "ta": "இருப்பு SMS மூலம் வரும்"
+          },
+          "source": "https://www.sltmobitel.lk/support?type=mobile&firstTab=prepaid&secondTab=check-balance",
           "checked": "2026-12-05"
         },
         {
-          "id": "data-menu",
+          "id": "bill-postpaid",
+          "type": "check",
+          "code": "#1456#",
+          "label": {
+            "en": "Postpaid bill update",
+            "si": "පසුගෙවුම් බිල් තොරතුරු",
+            "ta": "போஸ்ட்பெய்ட் பில் விவரம்"
+          },
+          "source": "https://www.sltmobitel.lk/support?type=mobile&firstTab=postpaid&secondTab=usage-and-balance",
+          "checked": "2026-12-05"
+        },
+        {
+          "id": "internet-plans",
           "type": "menu",
           "code": "#170#",
           "label": {
-            "en": "Data menu",
-            "si": "ඩේටා මෙනුව",
-            "ta": "டேட்டா மெனு"
+            "en": "Internet plans menu",
+            "si": "අන්තර්ජාල පැකේජ මෙනුව",
+            "ta": "இணையத் திட்டங்கள் மெனு"
           },
           "hint": {
-            "en": "Data balance and data add-ons",
-            "si": "ඩේටා ශේෂය සහ ඩේටා පැකේජ",
-            "ta": "டேட்டா இருப்பு மற்றும் டேட்டா இணைப்புகள்"
+            "en": "View and activate data plans",
+            "si": "ඩේටා පැකේජ බලන්න සහ සක්‍රිය කරන්න",
+            "ta": "டேட்டா திட்டங்களைப் பார்த்து இயக்கவும்"
           },
-          "source": "https://www.mobitel.lk/smart-loan",
+          "source": "https://www.sltmobitel.lk/support?type=mobile&firstTab=broadband&secondTab=broadband-diy-codes",
+          "checked": "2026-12-05"
+        },
+        {
+          "id": "self-care",
+          "type": "menu",
+          "code": "#888#",
+          "label": {
+            "en": "Self-care menu",
+            "si": "ස්වයං සේවා මෙනුව",
+            "ta": "சுய சேவை மெனு"
+          },
+          "hint": {
+            "en": "Product information and services",
+            "si": "නිෂ්පාදන තොරතුරු සහ සේවා",
+            "ta": "தயாரிப்புத் தகவல் மற்றும் சேவைகள்"
+          },
+          "source": "https://www.sltmobitel.lk/support?type=mobile&firstTab=prepaid&secondTab=self-help-code",
           "checked": "2026-12-05"
         }
       ]
@@ -168,9 +202,9 @@
       "id": "airtel",
       "name": "Airtel",
       "note": {
-        "en": "Airtel Lanka is run by Dialog Axiata since 2024. airtel.lk lists no balance code yet.",
-        "si": "2024 සිට Airtel Lanka Dialog Axiata විසින් පවත්වාගෙන යයි. airtel.lk හි තවම ශේෂ කේතයක් නැත.",
-        "ta": "2024 முதல் Airtel Lanka-வை Dialog Axiata நடத்துகிறது. airtel.lk-இல் இன்னும் இருப்புக் குறியீடு இல்லை."
+        "en": "Airtel Lanka is run by Dialog Axiata since 2024. We could not find a balance code on airtel.lk yet.",
+        "si": "2024 සිට Airtel Lanka Dialog Axiata විසින් පවත්වාගෙන යයි. airtel.lk හි ශේෂ කේතයක් අපට තවම සොයාගත නොහැකි විය.",
+        "ta": "2024 முதல் Airtel Lanka-வை Dialog Axiata நடத்துகிறது. airtel.lk-இல் இருப்புக் குறியீட்டை இன்னும் கண்டுபிடிக்க முடியவில்லை."
       },
       "actions": [
         {

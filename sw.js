@@ -1,6 +1,6 @@
 // Podi by Kumar Jayaranga: offline support.
 // Bump VERSION when shipping new files so old caches are dropped.
-const VERSION = 'podi-v1';
+const VERSION = 'podi-v2';
 const FILES = [
   './',
   'index.html',

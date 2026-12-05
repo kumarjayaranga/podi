@@ -2,7 +2,7 @@
 
 <h1 align="center">Podi</h1>
 <p align="center"><b>by Kumar Jayaranga</b></p>
-<p align="center">Every Sri Lankan mobile USSD code as one-tap buttons, in Sinhala, Tamil and English.<br>Works offline. Needs no data and no app store.</p>
+<p align="center">Sri Lankan mobile USSD codes as one-tap buttons, in Sinhala, Tamil and English.<br>Works offline. Needs no data and no app store.</p>
 
 <p align="center"><a href="https://kumarjayaranga.github.io/podi/"><b>Open Podi →</b></a></p>
 
@@ -12,7 +12,7 @@
 
 To check your balance or open a data menu you either memorise codes like `*344#` or open a large operator app that needs data and a login. USSD codes work with zero data, but almost nobody remembers them.
 
-Podi puts them all on one small page. Tap a button and your phone dialler opens with the code filled in. Press call.
+Podi puts the official ones on one small page. Tap a button and your phone dialler opens with the code filled in. Press call.
 
 ## Features
 
@@ -31,8 +31,10 @@ Podi puts them all on one small page. Tap a button and your phone dialler opens 
 | Dialog | `#678#` | Data and broadband menu (data balance, plans, credit services) | [dialog.lk](https://dialog.lk/support/self-help-channel/dial-codes) |
 | Dialog | `#107#` | Mobile services menu | [dialog.lk](https://dialog.lk/support/self-help-channel/dial-codes) |
 | Dialog | `#356#` | Reload loan and data loan ⚠️ | [dialog.lk](https://www.dialog.lk/value-added-services/dialog-reload-loan) |
-| SLT-Mobitel | `*100#` | Check balance | [mobitel.lk](https://www.mobitel.lk/smart-loan) |
-| SLT-Mobitel | `#170#` | Data menu (data balance, add-ons) | [mobitel.lk](https://www.mobitel.lk/smart-loan) |
+| SLT-Mobitel | `*100#` | Prepaid balance (reply by SMS) | [sltmobitel.lk](https://www.sltmobitel.lk/support?type=mobile&firstTab=prepaid&secondTab=check-balance) |
+| SLT-Mobitel | `#1456#` | Postpaid bill update | [sltmobitel.lk](https://www.sltmobitel.lk/support?type=mobile&firstTab=postpaid&secondTab=usage-and-balance) |
+| SLT-Mobitel | `#170#` | Internet plans menu (view and activate) | [sltmobitel.lk](https://www.sltmobitel.lk/support?type=mobile&firstTab=broadband&secondTab=broadband-diy-codes) |
+| SLT-Mobitel | `#888#` | Self-care menu | [sltmobitel.lk](https://www.sltmobitel.lk/support?type=mobile&firstTab=prepaid&secondTab=self-help-code) |
 | Hutch | `*344#` | Prepaid balance | [hutch.lk](https://hutch.lk/account-balance/) |
 | Hutch | `*444#` | Postpaid balance | [hutch.lk](https://hutch.lk/account-balance/) |
 | Hutch | `*123#` | Main menu | [hutch.lk](https://hutch.lk/ultimate-code/) |
@@ -42,7 +44,7 @@ Podi puts them all on one small page. Tap a button and your phone dialler opens 
 
 All codes were checked against the operators' own websites on 2026-12-05. ⚠️ means the code takes a loan and fees apply.
 
-**Known gaps:** Dialog and Airtel do not publish a direct balance-check code on their websites, so Podi does not include one. If you know an official one, please send it with a link.
+**Known gaps:** we could not find a direct balance-check code on the Dialog or Airtel websites, so Podi does not include one. If you know an official one, please send it with a link.
 
 ## iPhone
 
