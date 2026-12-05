@@ -1,0 +1,17 @@
+{
+  "name": "Podi by Kumar Jayaranga",
+  "short_name": "Podi",
+  "description": "One-tap USSD codes for Sri Lankan mobile networks, in Sinhala, Tamil and English. Made by Kumar Jayaranga.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f4ef",
+  "theme_color": "#0f5c4d",
+  "lang": "en",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

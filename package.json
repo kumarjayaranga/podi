@@ -1,0 +1,19 @@
+{
+  "name": "podi",
+  "version": "1.0.0",
+  "description": "Podi by Kumar Jayaranga: one-tap USSD codes for Sri Lankan mobile networks, in Sinhala, Tamil and English. Works offline.",
+  "author": "Kumar Jayaranga",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "homepage": "https://kumarjayaranga.github.io/podi/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kumarjayaranga/podi.git"
+  },
+  "scripts": {
+    "test": "node --test tests/codes.test.mjs",
+    "start": "npx --yes serve ."
+  },
+  "keywords": ["sri-lanka", "ussd", "pwa", "sinhala", "tamil", "dialog", "mobitel", "hutch", "airtel"]
+}

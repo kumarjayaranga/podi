@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "operators": [
+    {
+      "id": "dialog",
+      "name": "Dialog",
+      "note": {
+        "en": "dialog.lk lists no direct balance code. Open #678# and pick option 2 for a 7-day charging summary, or use the MyDialog app.",
+        "si": "dialog.lk හි සෘජු ශේෂ කේතයක් නැත. #678# විවෘත කර 2 තෝරන්න (දින 7 ගාස්තු සාරාංශය), නැතහොත් MyDialog යෙදුම භාවිත කරන්න.",
+        "ta": "dialog.lk-இல் நேரடி இருப்புக் குறியீடு இல்லை. #678# திறந்து 2 ஐத் தேர்வு செய்யவும் (7 நாள் கட்டணச் சுருக்கம்), அல்லது MyDialog செயலியைப் பயன்படுத்தவும்."
+      },
+      "actions": [
+        {
+          "id": "data-menu",
+          "type": "menu",
+          "code": "#678#",
+          "label": {
+            "en": "Data & broadband menu",
+            "si": "ඩේටා සහ බ්‍රෝඩ්බෑන්ඩ් මෙනුව",
+            "ta": "டேட்டா & பிராட்பேண்ட் மெனு"
+          },
+          "hint": {
+            "en": "Data balance, data plans, credit services",
+            "si": "ඩේටා ශේෂය, ඩේටා පැකේජ, ණය සේවා",
+            "ta": "டேட்டா இருப்பு, டேட்டா திட்டங்கள், கடன் சேவைகள்"
+          },
+          "source": "https://dialog.lk/support/self-help-channel/dial-codes",
+          "checked": "2026-12-05"
+        },
+        {
+          "id": "mobile-menu",
+          "type": "menu",
+          "code": "#107#",
+          "label": {
+            "en": "Mobile services menu",
+            "si": "ජංගම සේවා මෙනුව",
+            "ta": "மொபைல் சேவைகள் மெனு"
+          },
+          "source": "https://dialog.lk/support/self-help-channel/dial-codes",
+          "checked": "2026-12-05"
+        },
+        {
+          "id": "loan",
+          "type": "loan",
+          "code": "#356#",
+          "label": {
+            "en": "Reload loan / data loan",
+            "si": "රීලෝඩ් ණය / ඩේටා ණය",
+            "ta": "ரீலோட் கடன் / டேட்டா கடன்"
+          },
+          "source": "https://www.dialog.lk/value-added-services/dialog-reload-loan",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "sltmobitel",
+      "name": "SLT-Mobitel",
+      "actions": [
+        {
+          "id": "balance",
+          "type": "check",
+          "code": "*100#",
+          "label": {
+            "en": "Check balance",
+            "si": "ශේෂය බලන්න",
+            "ta": "இருப்பைச் சரிபார்க்க"
+          },
+          "source": "https://www.mobitel.lk/smart-loan",
+          "checked": "2026-12-05"
+        },
+        {
+          "id": "data-menu",
+          "type": "menu",
+          "code": "#170#",
+          "label": {
+            "en": "Data menu",
+            "si": "ඩේටා මෙනුව",
+            "ta": "டேட்டா மெனு"
+          },
+          "hint": {
+            "en": "Data balance and data add-ons",
+            "si": "ඩේටා ශේෂය සහ ඩේටා පැකේජ",
+            "ta": "டேட்டா இருப்பு மற்றும் டேட்டா இணைப்புகள்"
+          },
+          "source": "https://www.mobitel.lk/smart-loan",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "hutch",
+      "name": "Hutch",
+      "actions": [
+        {
+          "id": "balance-prepaid",
+          "type": "check",
+          "code": "*344#",
+          "label": {
+            "en": "Prepaid balance",
+            "si": "පෙරගෙවුම් ශේෂය",
+            "ta": "ப்ரீபெய்ட் இருப்பு"
+          },
+          "source": "https://hutch.lk/account-balance/",
+          "checked": "2026-12-05"
+        },
+        {
+          "id": "balance-postpaid",
+          "type": "check",
+          "code": "*444#",
+          "label": {
+            "en": "Postpaid balance",
+            "si": "පසුගෙවුම් ශේෂය",
+            "ta": "போஸ்ட்பெய்ட் இருப்பு"
+          },
+          "source": "https://hutch.lk/account-balance/",
+          "checked": "2026-12-05"
+        },
+        {
+          "id": "main-menu",
+          "type": "menu",
+          "code": "*123#",
+          "label": {
+            "en": "Main menu",
+            "si": "ප්‍රධාන මෙනුව",
+            "ta": "முதன்மை மெனு"
+          },
+          "hint": {
+            "en": "Balance, data packs, calling packs, reload",
+            "si": "ශේෂය, ඩේටා පැකේජ, ඇමතුම් පැකේජ, රීලෝඩ්",
+            "ta": "இருப்பு, டேட்டா பேக்குகள், அழைப்பு பேக்குகள், ரீலோட்"
+          },
+          "source": "https://hutch.lk/ultimate-code/",
+          "checked": "2026-12-05"
+        },
+        {
+          "id": "last-5",
+          "type": "check",
+          "code": "*5510#",
+          "label": {
+            "en": "Last 5 transactions",
+            "si": "අවසන් ගනුදෙනු 5",
+            "ta": "கடைசி 5 பரிவர்த்தனைகள்"
+          },
+          "hint": {
+            "en": "Calls, SMS, reloads and data usage",
+            "si": "ඇමතුම්, SMS, රීලෝඩ් සහ ඩේටා භාවිතය",
+            "ta": "அழைப்புகள், SMS, ரீலோட் மற்றும் டேட்டா பயன்பாடு"
+          },
+          "source": "https://hutch.lk/account-balance/",
+          "checked": "2026-12-05"
+        },
+        {
+          "id": "airtime-advance",
+          "type": "loan",
+          "code": "*232#",
+          "label": {
+            "en": "Airtime advance (loan)",
+            "si": "ඒයාර්ටයිම් අත්තිකාරම (ණය)",
+            "ta": "ஏர்டைம் முன்பணம் (கடன்)"
+          },
+          "source": "https://hutch.lk/credit-management/",
+          "checked": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "airtel",
+      "name": "Airtel",
+      "note": {
+        "en": "Airtel Lanka is run by Dialog Axiata since 2024. airtel.lk lists no balance code yet.",
+        "si": "2024 සිට Airtel Lanka Dialog Axiata විසින් පවත්වාගෙන යයි. airtel.lk හි තවම ශේෂ කේතයක් නැත.",
+        "ta": "2024 முதல் Airtel Lanka-வை Dialog Axiata நடத்துகிறது. airtel.lk-இல் இன்னும் இருப்புக் குறியீடு இல்லை."
+      },
+      "actions": [
+        {
+          "id": "data-loan",
+          "type": "loan",
+          "code": "*345#",
+          "label": {
+            "en": "Data loan",
+            "si": "ඩේටා ණය",
+            "ta": "டேட்டா கடன்"
+          },
+          "hint": {
+            "en": "200MB or 500MB when your data runs out",
+            "si": "ඩේටා අවසන් වූ විට 200MB හෝ 500MB",
+            "ta": "டேட்டா தீர்ந்தால் 200MB அல்லது 500MB"
+          },
+          "source": "https://www.airtel.lk/airtel-services/",
+          "checked": "2026-12-05"
+        }
+      ]
+    }
+  ]
+}
